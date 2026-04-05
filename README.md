@@ -28,12 +28,15 @@ A real-time **Red Palm Weevil (RPW) Detection System** built using **YOLOv8**, c
 - NumPy  
 
 ---
+<img width="1890" height="1004" alt="Screenshot 2026-04-06 014926" src="https://github.com/user-attachments/assets/ee7dbe12-4da1-4ff9-a1ce-bc3d55f006fe" />
+<img width="1919" height="1072" alt="Screenshot 2026-02-21 004456" src="https://github.com/user-attachments/assets/b9564261-e719-4ea2-b45e-538734b02d9d" />
+
 
 ## 📁 Project Structure
 
 
 RPW_detection_with_yolo/
-│
+|
 ├── best.pt # Trained YOLOv8 model
 ├── webcam.py # Webcam detection
 ├── ip_camera.py # IP camera detection
